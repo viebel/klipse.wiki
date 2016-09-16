@@ -1,0 +1,28 @@
+# From Clojure to ClojureScript
+
+* rename files from `.clj` to `.cljc`
+* use `#?(:cljs ... :clj)` when a different code is needed for clojure and clojurescript
+* move the macros into a `.clj` file
+
+# From ClojureScript to Self-host compatible
+
+# Testing
+
+## Planck
+
+* install planck
+* move to the main folder of your library
+* Launch planck with the correct classpath: `planck -c`lein classpath`
+* require the namespaces of your libray
+* fix the bugs
+* test again
+
+Once you are done push the code to github and test online with KLIPSE.
+
+## KLIPSE
+
+* Open the KLIPSE REPL with `external-data-libs=[<your raw github root>]` e.g. `http://app.klipse.tech/?external-libs=[https://raw.githubusercontent.com/viebel/math.combinatorics/master/src/main/clojure/]`
+* require the namespaces of your libray
+* fix the bugs and re-push
+* test again
+
