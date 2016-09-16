@@ -12,7 +12,10 @@ In order to make a clojure library self host compatible, you need first to port 
 
 * install planck
 * move to the main folder of your library
-* Launch planck with the correct classpath: `planck -c`lein classpath`
+* Launch planck with the correct classpath: 
+```bash
+    planck -c`lein classpath`
+```
 * require the namespaces of your libray
 * fix the bugs
 * test again
