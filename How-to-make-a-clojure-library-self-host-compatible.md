@@ -1,3 +1,5 @@
+In order to make a clojure library self host compatible, you need first to port it to `cljc` and then make it self-host compatible.
+
 # From Clojure to ClojureScript
 
 * rename files from `.clj` to `.cljc`
@@ -5,8 +7,6 @@
 * move the macros into a `.clj` file
 
 # From ClojureScript to Self-host compatible
-
-# Testing
 
 ## Planck
 
