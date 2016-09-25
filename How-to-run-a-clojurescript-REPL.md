@@ -7,6 +7,6 @@
 
 ```
 (require '[cljs.js :as cljs :refer [js-eval eval-str empty-state]])
-(def sta (empty-state))
-(eval-str sta "(map inc [1 2 3])" "dontcare" {:eval cljs/js-eval :load identity} identity)
+(def my-state (empty-state))
+(eval-str my-state "(map inc [1 2 3])" "dontcare" {:eval js-eval} identity)
 ```
