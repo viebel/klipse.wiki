@@ -2,9 +2,9 @@ In order to make a clojure library self host compatible, you need first to port 
 
 # From Clojure to ClojureScript
 
-* rename files from `.clj` to `.cljc`
+* rename non macro files from `.clj` to `.cljc`
 * use `#?(:cljs ... :clj)` when a different code is needed for clojure and clojurescript
-* move the macros into a `.clj` file
+* move the macros code into a `.clj` or `.cljc` file
 
 # From ClojureScript to Self-host compatible
 
@@ -40,9 +40,6 @@ In self-host, reader conditionals always branch to `:cljs`.
 
 `Clojure` and `Clojurescript` data types and protocols are very different
 
-### Macros
-
-Macro code must be put in a separate file - `.clj` or `.cljc`
 
 ## Debugging
 
