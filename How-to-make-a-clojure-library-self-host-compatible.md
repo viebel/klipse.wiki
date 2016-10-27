@@ -29,3 +29,22 @@ Once you are done push the code to github and test online with KLIPSE.
 * fix the bugs and re-push
 * test again
 
+## Coding the port
+
+### Reader conditionals
+
+In self-host, reader conditionals always branch to `:cljs`.
+
+
+### Data Types and protocols
+
+`Clojure` and `Clojurescript` data types and protocols are very different
+
+### Macros
+
+Macro code must be put in a separate file - `.clj` or `.cljc`
+
+## Debugging
+
+It's hard!
+
