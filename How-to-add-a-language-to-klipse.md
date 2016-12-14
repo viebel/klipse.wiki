@@ -1,4 +1,6 @@
-# Create a namespace
+# Write a test page for your language
+
+# Create a namespace for your language
 
 ## register your language
 
