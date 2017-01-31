@@ -35,6 +35,16 @@ Once you are done push the code to github and test online with KLIPSE.
 
 In self-host, reader conditionals always branch to `:cljs` - **even for macro files**.
 
+As a result, the following will not compile:
+```
+;; foo/bar.cljc
+(ns foo.bar
+  #?(:cljs (:require-macros [foo.bar])))
+
+;; macro definitions
+```
+
+See https://github.com/clojure/clojurescript/wiki/Differences-from-Clojure#namespaces / _Implicit macro loading_.
 
 ### Data Types and protocols
 
