@@ -35,7 +35,7 @@ Once you are done push the code to github and test online with KLIPSE.
 
 In self-host, reader conditionals always branch to `:cljs` - **even for macro files**.
 
-As a result, the following will not compile (it will get into an endless loop to be precise):
+As a result, the following will not compile (it will get into an infinite loop to be precise):
 ```
 ;; foo/bar.cljc
 (ns foo.bar
