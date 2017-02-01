@@ -44,17 +44,6 @@ But at the end of the day, you will be very happy!
 
 In self-host, reader conditionals always branch to `:cljs` - **even for macro files**.
 
-As a result, the following will not compile (it will get into an infinite loop to be precise):
-```
-;; foo/bar.cljc
-(ns foo.bar
-  #?(:cljs (:require-macros [foo.bar])))
-
-;; macro definitions
-```
-
-See https://github.com/clojure/clojurescript/wiki/Differences-from-Clojure#namespaces / _Implicit macro loading_.
-
 ### Data Types and protocols
 
 `Clojure` and `Clojurescript` data types and protocols are very different
