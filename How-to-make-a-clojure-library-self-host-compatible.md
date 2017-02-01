@@ -8,15 +8,20 @@ In order to make a clojure library self host compatible, you need first to port 
 
 # From ClojureScript to Self-host compatible
 
-## Planck
+## Planck/Lumo
 
-* install planck
+* install planck and lumo
 * move to the main folder of your library
-* Launch planck with the correct classpath: 
+* Launch planck/lumo with the correct classpath: 
 ```bash
     planck -c`lein classpath`
 ```
-* require the namespaces of your libray
+or
+```bash
+    lumo -c`lein classpath`
+```
+
+* require the namespaces of your library
 * fix the bugs
 * test again
 
@@ -28,8 +33,12 @@ Once you are done push the code to github and test online with KLIPSE.
 * require the namespaces of your libray
 * fix the bugs and re-push
 * test again
+* add the `verbose=1` url parameter to get (helpful) debug messages
 
-## Coding the port
+## Tips and Tricks
+
+First of all, take a deep breath: it's not easy to make a lib self-host compatible.
+But at the end of the day, you will be very happy!
 
 ### Reader conditionals
 
