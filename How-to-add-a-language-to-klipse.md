@@ -1,4 +1,4 @@
-Let's say that you want to integrate a language named 'lingvo' into klipse
+Let's say that you want to integrate a language named `lingvo` into Klipse.
 
 ## Write a test page for your language
 
@@ -20,6 +20,7 @@ Take a look for instance at the [lua test page](https://github.com/viebel/klipse
 (register-mode "lingvo" "selector_lingvo" opts)
 ```
 
+Take a look for instance at https://github.com/viebel/klipse/blob/master/src/klipse/lang/oblivion.cljs or any other namespace under https://github.com/viebel/klipse/blob/master/src/klipse/lang/oblivion.cljs
 
 ## require the namespace you created
 
