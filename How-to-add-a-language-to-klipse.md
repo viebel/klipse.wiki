@@ -20,7 +20,7 @@ Take a look for instance at the [lua test page](https://github.com/viebel/klipse
 (register-mode "lingvo" "selector_lingvo" opts)
 ```
 
-Take a look for instance at https://github.com/viebel/klipse/blob/master/src/klipse/lang/oblivion.cljs or any other namespace under https://github.com/viebel/klipse/blob/master/src/klipse/lang/oblivion.cljs
+Take a look for instance at https://github.com/viebel/klipse/blob/master/src/klipse/lang/oblivion.cljs or any other namespace under https://github.com/viebel/klipse/tree/master/src/klipse/lang.
 
 ## require the namespace you created
 
