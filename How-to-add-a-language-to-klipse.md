@@ -6,6 +6,14 @@ Let's say that you want to integrate a language named `lingvo` into Klipse.
 1. Create a file `src/klipse/lang/lingvo.cljs` for your namespace `klipse.lang.lingvo`. 
 2. Inside the namespace, call:
 ```clojure
+(ns klipse.lang.lingvo
+  (:use-macros [purnam.core :only [? ! !>]])
+  (:require-macros
+   [cljs.core.async.macros :refer [go]])
+  (:require
+   [goog.dom :as gdom]
+   [klipse.common.registry :refer [scripts-src codemirror-mode-src register-mode]]))
+
 (defn eval [src opts]
   (go (js/evalLingvoString src)))
 
