@@ -1,10 +1,5 @@
 Let's say that you want to integrate a language named `lingvo` into Klipse.
 
-## Write a test page for your language
-
-Write a test page `resources/public/lingvo-dbg.html` for your language.
-
-Take a look for instance at the [lua test page](https://github.com/viebel/klipse/blob/master/resources/public/lua-dbg.html)
 
 ## Create a namespace for your language
 
@@ -29,3 +24,17 @@ You need to require the namespace you just created from 3 files:
 - src/klipse/run/all.cljs
 - src/klipse/run/plugin/plugin.cljs
 - src/klipse/run/plugin_prod/plugin.cljs
+
+## Test
+
+Create a test page for your language `resources/public/lingvo-dbg.html` for your language.
+
+Take a look for instance at the [lua test page](https://github.com/viebel/klipse/blob/master/resources/public/lua-dbg.html)
+
+Launch Klipse with figwheel:
+
+```bash
+rlwrap lein run -m clojure.main scripts/figwheel.clj
+```
+
+Open your test page e.g. http://localhost:5014/lingvo-dbg.html
