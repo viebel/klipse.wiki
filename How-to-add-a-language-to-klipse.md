@@ -3,13 +3,16 @@ Let's say that you want to integrate a language named `lingvo` into Klipse.
 
 ## Create a namespace for your language
 
-1. Create a namespace `klipse.lang.lingvo`
+1. Create a file `src/klipse/lang/lingvo.cljs` for your namespace `klipse.lang.lingvo`. 
 2. Inside the namespace, call:
 ```clojure
+(defn eval [src opts]
+  (go (js/evalLingvoString src)))
+
 (def opts {:editor-in-mode "text/lingvo" ;; the codemirror mode that fits your language
            :editor-out-mode "text"
            :eval-fn eval ;; the function that evals code in your language
-           :external-scripts [(codemirror-mode-src "lingvo") lingvo-standalone-url] ;; the url of lingvo standalone javascript file 
+           :external-scripts [(codemirror-mode-src "lingvo") lingvo-standalone-url] ;; the url of lingvo standalone javascript file that implements the global javascript function `window.evalLingvoString`
            :comment-str "--"})
 
 (register-mode "lingvo" "selector_lingvo" opts)
