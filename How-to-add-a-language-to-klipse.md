@@ -1,5 +1,5 @@
 Let's say that you want to integrate a language named `lingvo` into Klipse.
-
+Before you start manipulating code inside Klipse, you need to provide a standalone javascript file that can evaluate `lingvo` code.
 
 ## Create a namespace for your language
 
@@ -7,7 +7,6 @@ Let's say that you want to integrate a language named `lingvo` into Klipse.
 2. Inside the namespace, call:
 ```clojure
 (ns klipse.lang.lingvo
-  (:use-macros [purnam.core :only [? ! !>]])
   (:require-macros
    [cljs.core.async.macros :refer [go]])
   (:require
