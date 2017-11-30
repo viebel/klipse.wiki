@@ -1,4 +1,5 @@
 Let's say that you want to integrate a language named `lingvo` into Klipse.
+
 Before you start manipulating code inside Klipse, you need to provide a standalone javascript file that can evaluate `lingvo` code.
 
 ## Create a namespace for your language
