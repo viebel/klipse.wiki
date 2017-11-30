@@ -38,6 +38,7 @@ You need to require the namespace you just created from 3 files:
 
 ## Test
 
+Run Klipse locally, as explained [here](https://github.com/viebel/klipse/blob/master/contributing.md#run-locally-figwheel--devcards).
 Create a test page for your language `resources/public/lingvo-dbg.html` for your language.
 
 Take a look for instance at the [lua test page](https://github.com/viebel/klipse/blob/master/resources/public/lua-dbg.html)
