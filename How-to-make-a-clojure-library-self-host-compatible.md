@@ -5,6 +5,7 @@ In order to make a clojure library self host compatible, you need first to port 
 * rename non macro files from `.clj` to `.cljc`
 * use [reader conditionals](http://clojure.org/guides/reader_conditionals) when a different code is needed for clojure and clojurescript
 * move the macros code into a `.clj` or `.cljc` file
+* Use [macrovich](https://github.com/cgrand/macrovich): It simplifies a lot the write of self-host compatible macros
 
 # From ClojureScript to Self-host compatible
 
