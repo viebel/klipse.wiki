@@ -1,0 +1,1 @@
+If you want to klipsify an HTML element that contains code snippet.
