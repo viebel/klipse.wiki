@@ -5,11 +5,11 @@ But `my-lib` is not self hosted compatible.
 
 # Solution
 
-Compile `my-lib` to a JavaScript file named `<my_lib_bundle>.js` and include the Javascript file in the page where you run Klipse.
+Compile `my-lib` as a JavaScript bundle file named `<my_lib_bundle>.js` and include the Javascript file in the page where you run Klipse.
 
 # How to compile?
 
-When we compile `my-lib`, we need to omit namespaces that are already contained in Klipse (e.g `cljs.core`, `clojure.set` etc...).
+When we compile `my-lib` as a JavaScript bundle, we need to omit namespaces that are already contained in Klipse (e.g `cljs.core`, `clojure.set` etc...).
 
 The simplest way to generate a bundle from `my-lib` without the common namespaces with Klipse is to use the [modules flag of the ClojureScript compiler](https://clojurescript.org/reference/compiler-options#modules).
 
